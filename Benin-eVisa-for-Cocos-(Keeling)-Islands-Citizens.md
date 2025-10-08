@@ -1,4 +1,3 @@
-# Benin eVisa for Cocos (Keeling) Islands Citizens
 ![alt](https://image2url.com/images/1759904301409-b200f3c9-0b8d-419e-8bb0-8dd398c65644.jpg)
 
 If you’re a citizen of the Cocos (Keeling) Islands dreaming of exploring the vibrant culture, rich heritage and stunning landscapes of West Africa, Benin is a destination that deserves a top spot on your travel list. From the bustling streets of Cotonou to the historical wonders of Ouidah and the breathtaking Pendjari National Park, Benin offers a captivating blend of history, nature and adventure.
